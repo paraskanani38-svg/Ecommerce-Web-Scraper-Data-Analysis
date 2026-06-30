@@ -1,0 +1,41 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# --- Virtual environments ---
+venv/
+env/
+.venv/
+ENV/
+
+# --- Project-generated data (regenerate by running the pipeline) ---
+data/*.csv
+database/*.db
+logs/*.log
+output/charts/*.png
+
+# Keep the folder structure itself tracked in git
+!data/.gitkeep
+!database/.gitkeep
+!logs/.gitkeep
+!output/charts/.gitkeep
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- IDE / editor files ---
+.vscode/
+.idea/
+*.swp
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
+
+# --- Environment variables / secrets ---
+.env
